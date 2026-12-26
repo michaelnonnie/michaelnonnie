@@ -31,6 +31,8 @@ Skilled trades and manufacturing professional based in Carol Stream, Illinois. C
 
 - Portfolio: [https://michaelnonnie.github.io](https://michaelnonnie.github.io)
 - LinkedIn: [https://www.linkedin.com/in/michael-nonnie](https://www.linkedin.com/in/michael-nonnie)
+- Instagram: [https://www.instagram.com/michael.nonnie/](https://www.instagram.com/michael.nonnie/)
+- Medium: [https://michaelnonnie.medium.com/](https://michaelnonnie.medium.com/)
 - about.me: [https://about.me/michaelnonnie](https://about.me/michaelnonnie)
 - Linktree: [https://linktr.ee/michaelnonnie](https://linktr.ee/michaelnonnie)
 - Gravatar: [https://gravatar.com/practicallyuniquef8e87c815d](https://gravatar.com/practicallyuniquef8e87c815d)
